@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "123456789",
+    "project_id": "vidyarthibus-dummy",
+    "storage_bucket": "vidyarthibus-dummy.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789:android:abcdef123456",
+        "android_client_info": {
+          "package_name": "com.chethan.vidyarthibus"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaDummyKey"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
